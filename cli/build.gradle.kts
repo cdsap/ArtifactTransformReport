@@ -4,7 +4,7 @@ plugins {
     kotlin("jvm") version "2.5.0"
     application
     id("io.github.cdsap.fatbinary") version "1.1.1"
-    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 group = "org.example"
